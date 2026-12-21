@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Mapping 20,000 fish ponds in Karnataka"
+title: "Mapping fish ponds in Karnataka"
 order: 6
 employer: "Humanitarian OpenStreetMap Team, Open Mapping Hub Asia Pacific"
 summary: "A two-stage crowd mapping pipeline that found the ponds a fish farming startup needed to reach its farmers."
