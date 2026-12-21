@@ -6,6 +6,8 @@ redirect_from:
   - /page2/
 ---
 
+Essays and field reports.
+
 <div class="posts">
   {% for post in site.posts %}
     <article class="post">

@@ -2,44 +2,45 @@
 layout: default
 ---
 
-<div class="posts">
-  {% for post in paginator.posts %}
+<div class="landing">
+
+  <p>I work where field data, open data platforms and mobile products meet. At Kathmandu Living Labs I led the tech team whose data collection app was used by more than 2,500 engineers to survey 1 million households after the 2015 earthquake. At Datopian I ran product delivery for CKAN open data platforms. At the Humanitarian OpenStreetMap Team I did product discovery for mapping tools used by communities across Asia and the Pacific. Since August 2024 I have worked as a freelance Android developer; one engagement in that period was Android SDK work for Splitkey at Cybernetica. I still build, in Kotlin, Python and SQL.</p>
+
+  <p>My current focus is open data provenance: whether the data behind a map, a model or a digital twin can show where it came from, how it changed, and who stands behind it. I write about that here.</p>
+
+  <h2>Selected work</h2>
+
+  <div class="featured-work">
+    {% assign featured = site.work | where: "featured", true | sort: "order" %}
+    {% for story in featured %}
     <article class="post">
+      <h3><a href="{{ site.baseurl }}{{ story.url }}">{{ story.title }}</a></h3>
+      <p>{{ story.featured_summary }}</p>
+      <a href="{{ site.baseurl }}{{ story.url }}" class="read-more">Read the story</a>
+    </article>
+    {% endfor %}
+  </div>
 
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
+  <p><a href="{{ site.baseurl }}/work/">All work stories</a></p>
 
+  <h2>Writing</h2>
+
+  <div class="posts">
+    {% for post in site.posts limit: 3 %}
+    <article class="post">
+      <h3><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h3>
       <div class="entry">
         {{ post.excerpt }}
       </div>
-
       <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
     </article>
-  {% endfor %}
-
-  {% if paginator.total_pages > 1 %}
-  <div class="pagination">
-    {% if paginator.previous_page %}
-      <a href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' }}">&laquo; Prev</a>
-    {% else %}
-      <span>&laquo; Prev</span>
-    {% endif %}
-
-    {% for page in (1..paginator.total_pages) %}
-      {% if page == paginator.page %}
-        <em>{{ page }}</em>
-      {% elsif page == 1 %}
-        <a href="{{ '/' | prepend: site.baseurl | replace: '//', '/' }}">{{ page }}</a>
-      {% else %}
-        <a href="{{ site.paginate_path | prepend: site.baseurl | replace: '//', '/' | replace: ':num', page }}">{{ page }}</a>
-      {% endif %}
     {% endfor %}
-
-    {% if paginator.next_page %}
-      <a href="{{ paginator.next_page_path | prepend: site.baseurl | replace: '//', '/' }}">Next &raquo;</a>
-    {% else %}
-      <span>Next &raquo;</span>
-    {% endif %}
   </div>
-  {% endif %}
+
+  <p><a href="{{ site.baseurl }}/writing/">Browse all writing</a></p>
+
+  <h2>Contact</h2>
+
+  <p>The fastest way to reach me is email: <a href="mailto:pudasaininirab@gmail.com">pudasaininirab@gmail.com</a>. You can also find me on <a href="https://www.linkedin.com/in/nirab">LinkedIn</a> and <a href="https://github.com/nirabpudasaini">GitHub</a>.</p>
 
 </div>
