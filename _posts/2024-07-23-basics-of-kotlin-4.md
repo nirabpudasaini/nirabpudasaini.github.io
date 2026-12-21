@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Kotlin Basics - Conditionals
+published: false
 ---
 
 Conditionals will let you execute different block of code based on coditions that you define in your program. Like any other language conditions are very important concept in Kotlin as it allows your code to be dynamic, by providing it with abalibility to handle descisions. There are two ways to implement conditions in a Kotlin program. 

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Kotlin Basics - Basic Data Types
+published: false
 ---
 
 In this post, we will explore how to take input from the user in the console. We will also explore the basic data types in Kotlin including numbers, strings, booleans and arrays. We will also look at common operations on these data types and how to perform them. This will also include some unique nuances of Kotlin language while dealing with these data types. 
