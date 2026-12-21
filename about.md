@@ -38,7 +38,7 @@ My current focus is open data provenance, GeoAI and digital twins. The question 
 ## Selected work
 
 - **[QuakeMap (2015)]({{ site.baseurl }}/work/quakemap/):** report verification for the Nepal earthquake response, 2,035 reports tracked from first report to action taken.
-- **[Data collection for 1 million households (2015 to 2018)]({{ site.baseurl }}/work/kll-housing/):** the Kathmandu Living Labs app and pipeline used by more than 2,500 engineers in the National Housing Reconstruction Program.
+- **[Data collection for 1 million households (2015 to 2018)]({{ site.baseurl }}/work/kll-reconstruction/):** the Kathmandu Living Labs app and pipeline used by more than 2,500 engineers in the National Housing Reconstruction Program.
 - **[OpenStreetMap in Bhutan (2016)]({{ site.baseurl }}/work/bhutan-osm/):** helping start the OSM community with the World Bank, Thimphu Thromde and Royal Thimphu College, designed for handover: local trainers, documented import process, interns hired by the city to carry it forward.
 - **[CKAN platforms at Datopian (2020 to 2021)]({{ site.baseurl }}/work/datopian-ckan/):** delivery-side product ownership for open data platforms.
 - **Small pond mapping in Karnataka (2023):** a two-stage pipeline at HOT, MapSwipe detection followed by Tasking Manager digitization and validation, mapping ponds for an aquaculture startup reaching small farmers.
