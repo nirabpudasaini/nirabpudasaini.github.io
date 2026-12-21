@@ -306,16 +306,116 @@ footer {
   text-align: center;
 }  
 
-// .featured-work (homepage)
+// Dark Map theme (2026-12-21)
 
-.featured-work > .post {
-  padding-bottom: 1em;
-  border-bottom: 1px solid $lightGray;
+$dm-bg: #0b1420;
+$dm-panel: #101e30;
+$dm-line: #1d3550;
+$dm-ink: #dbe7f3;
+$dm-bright: #f0f7ff;
+$dm-muted: #8fb3d1;
+$dm-accent: #38bdf8;
+
+body {
+  background: $dm-bg;
+  background-image: linear-gradient(rgba(56,189,248,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(56,189,248,.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+  color: $dm-ink;
+  font: 17px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-.featured-work > .post:last-child {
-  border-bottom: none;
+.container { max-width: 800px; }
+
+h1, h2, h3, h4, h5, h6 { color: $dm-bright; line-height: 1.3; }
+h1 { font-size: 34px; }
+h2 { font-size: 24px; margin-top: 1.6em; }
+p, li { color: $dm-ink; }
+a { color: $dm-accent; }
+a:hover { color: #7dd3fc; }
+strong { color: $dm-bright; }
+hr { border-color: $dm-line; }
+blockquote { border-left: 3px solid $dm-accent; color: $dm-muted; }
+code { background: $dm-panel; color: #7dd3fc; border: 1px solid $dm-line; border-radius: 4px; padding: 1px 5px; }
+pre { background: $dm-panel; border: 1px solid $dm-line; border-radius: 8px; }
+pre code { border: none; }
+table { border-color: $dm-line; }
+th, td { border-color: $dm-line; }
+img { border-radius: 8px; }
+
+::selection { background: $dm-accent; color: #06202f; }
+::-moz-selection { background: $dm-accent; color: #06202f; }
+
+// Masthead
+.wrapper-masthead {
+  margin-bottom: 40px;
+  background: rgba(11,20,32,.92);
+  border-bottom: 1px solid $dm-line;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
+.masthead { border-bottom: none; padding: 14px 0; }
+.site-avatar { width: 52px; height: 52px; }
+.site-avatar img { border-radius: 12px; border: 1px solid $dm-line; }
+.site-name { color: $dm-bright; font-size: 21px; font-weight: 700; }
+.site-name a { color: $dm-bright; }
+.site-description { color: $dm-muted; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+nav a { color: $dm-ink; font-weight: 600; }
+nav a:hover { color: $dm-accent; }
+
+// Footer
+.wrapper-footer { background: $dm-bg; border-top: 1px solid $dm-line; }
+footer { color: $dm-muted; }
+
+// Homepage hero
+.kicker {
+  color: $dm-accent;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 13px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.landing > p:first-of-type { font-size: 19px; color: #b9cee2; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 6px; }
+.chip {
+  border: 1px solid #24507a;
+  color: #7dd3fc;
+  background: rgba(14,165,233,.08);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 13px;
+}
+
+// Story cards (homepage featured + Work index)
+.featured-work, .work-cards { display: grid; gap: 14px; margin: 18px 0; }
+.featured-work > .post, .work-cards > .post {
+  background: $dm-panel;
+  border: 1px solid $dm-line;
+  border-radius: 14px;
+  padding: 20px 22px;
+}
+.featured-work > .post:hover, .work-cards > .post:hover { border-color: $dm-accent; }
+.featured-work h3, .work-cards h3 { margin: 0 0 6px; font-size: 20px; }
+.featured-work h3 a, .work-cards h3 a { color: $dm-bright; text-decoration: none; }
+.featured-work h3 a:hover, .work-cards h3 a:hover { color: $dm-accent; }
+.story-meta {
+  color: $dm-accent;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.featured-work p, .work-cards p { color: #b9cee2; margin: 0 0 8px; }
+.read-more { color: $dm-accent; font-weight: 700; text-transform: none; font-size: 15px; }
+
+// Writing list
+.posts > .post { border-bottom: 1px solid $dm-line; padding-bottom: 1em; }
+.posts h1 { font-size: 22px; }
+.date { color: $dm-muted; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+
+// Story pages
+.post > .entry h2 { border-top: 1px solid $dm-line; padding-top: .8em; }
 
 // Settled on moving the import of syntax highlighting to the bottom of the CSS
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start

@@ -4,9 +4,19 @@ layout: default
 
 <div class="landing">
 
+  <p class="kicker">Open data · Geospatial · Digital twins</p>
+
   <p>I work where field data, open data platforms and mobile products meet. At Kathmandu Living Labs I led the tech team whose data collection app was used by more than 2,500 engineers to survey 1 million households after the 2015 earthquake. At Datopian I ran product delivery for CKAN open data platforms. At the Humanitarian OpenStreetMap Team I did product discovery for mapping tools used by communities across Asia and the Pacific. Since August 2024 I have worked as a freelance Android developer; one engagement in that period was Android SDK work for Splitkey at Cybernetica. I still build, in Kotlin, Python and SQL.</p>
 
   <p>My current focus is open data provenance: whether the data behind a map, a model or a digital twin can show where it came from, how it changed, and who stands behind it. I write about that here.</p>
+  
+  <div class="chips">
+    <span class="chip">Open data provenance</span>
+    <span class="chip">Geospatial platforms</span>
+    <span class="chip">Field data systems</span>
+    <span class="chip">Android and SDKs</span>
+    <span class="chip">Digital twins</span>
+  </div>
 
   <h2>Selected work</h2>
 
@@ -14,6 +24,7 @@ layout: default
     {% assign featured = site.work | where: "featured", true | sort: "order" %}
     {% for story in featured %}
     <article class="post">
+      <div class="story-meta">{{ story.employer }}</div>
       <h3><a href="{{ site.baseurl }}{{ story.url }}">{{ story.title }}</a></h3>
       <p>{{ story.featured_summary }}</p>
       <a href="{{ site.baseurl }}{{ story.url }}" class="read-more">Read the story</a>

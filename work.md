@@ -6,12 +6,17 @@ permalink: /work/
 
 Stories from the work itself: the problem, what I owned, what happened, and what it taught me. These are the projects behind the roles on my [About page]({{ site.baseurl }}/about/).
 
-{% assign stories = site.work | sort: "order" %}
-{% for story in stories %}
-## [{{ story.title }}]({{ site.baseurl }}{{ story.url }})
-
-{{ story.employer }}. {{ story.summary }}
-{% endfor %}
+<div class="work-cards">
+  {% assign stories = site.work | sort: "order" %}
+  {% for story in stories %}
+  <article class="post">
+    <div class="story-meta">{{ story.employer }}</div>
+    <h3><a href="{{ site.baseurl }}{{ story.url }}">{{ story.title }}</a></h3>
+    <p>{{ story.summary }}</p>
+    <a href="{{ site.baseurl }}{{ story.url }}" class="read-more">Read the story</a>
+  </article>
+  {% endfor %}
+</div>
 
 ## Further reading
 
