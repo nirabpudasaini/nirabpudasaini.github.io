@@ -6,90 +6,51 @@ permalink: /about/
 
 # Nirab Pudasaini
 
-**Location:** Tallinn Metropolitan Area  
-**Mobile:** +977-9841271222  
-**Email:** developer.nirab@gmail.com  
-**LinkedIn:** [linkedin.com/in/nirab](https://www.linkedin.com/in/nirab)
+**Location:** Tallinn, Estonia  
+**Email:** [pudasaininirab@gmail.com](mailto:pudasaininirab@gmail.com)  
+**LinkedIn:** [linkedin.com/in/nirab](https://www.linkedin.com/in/nirab)  
+**GitHub:** [github.com/nirabpudasaini](https://github.com/nirabpudasaini)
 
-## Professional Summary
+I am a Technical Product Manager and Android engineer based in Tallinn, Estonia. For most of my career I have worked on the same problem from different sides: how data collected in the field becomes data people can trust and act on. I still build, in Kotlin, Python and SQL.
 
-Experienced technology professional with over a decade of expertise in developing and implementing open-source solutions. Adept in mobile application development, spatial data analysis, and map-based data visualization. Proven ability to lead teams and manage projects, with a focus on creating impactful and innovative technologies. Passionate about leveraging technology for civic and humanitarian applications.
+## Where it started: field data in Nepal
 
-## Skills
+At Kathmandu Living Labs (2013 to 2018) I led the tech team building mobile and web tools for disaster response, governance and agriculture. After the 2015 earthquake we built QuakeMap, a system that took scattered reports from social media, SMS and phone calls, verified them with volunteers, forwarded them to responders, and tracked each report until it was acted on: 2,035 reports in, 978 verified, 434 acted on, 309 closed. The same team built the data collection app used by more than 2,500 engineers to survey 1 million households in Nepal's National Housing Reconstruction Program, with the pipeline that carried that data to government for analysis.
 
-- **Programming Languages:** Kotlin, Java, Python, R
-- **Mobile Development:** Android (Java, Kotlin), React Native
-- **Data Analysis & Visualization:** QGIS, Mapbox, Maplibre, Leaflet
-- **Web Development:** HTML, CSS, JavaScript
-- **Tools & Platforms:** Git, Docker
-- **Project Management:** Agile, Scrum
+The lesson from those years still shapes my work: data quality is decided in the field, by the schema, the training and the feedback loop, long before anyone opens a dashboard. I wrote about that work at the time, in [opensource.com](https://opensource.com/life/16/6/open-source-open-data-nepal-earthquake) and [GeoSpatial World](https://www.geospatialworld.net/article/osm-revolutionizing-farming-nepal/), and later studied it in my master's thesis.
 
-## Professional Experience
+## Platforms people rely on
 
-### Humanitarian OpenStreetMap Team
-**Open Tech and Innovation Specialist**  
-*2022 – Present*
+At Datopian (2020 to 2021), as Product Owner for CKAN open data platforms, I worked the delivery side: backlogs, sprints, and the Python pipelines that feed government and enterprise data portals. 
 
-- Design and implementation of projects and open-source solutions to enhance data accuracy and accessibility for humanitarian agencies.
-- Collaborated with cross-functional teams to support disaster exposure and risk analysis projects.
-- Facilitated training sessions for local and international stakeholders on using open mapping tools and technologies.
+At the Humanitarian OpenStreetMap Team (2022 to 2024) I worked the discovery side, on mapping tools including the Tasking Manager, fAIr and OpenAerialMap, with more than 2,000 developers across 26 Asia-Pacific countries and more than 20 social enterprises I advised in India, Sri Lanka, Nepal and Bangladesh.
 
-### Datopian
-**Product Owner**  
-*2020 – 2022*
+Delivery and discovery taught me the same thing from opposite ends. A data platform is a promise about data: that it is what it claims to be, that it is current, and that someone is accountable when it is not. Most platforms keep the first part of that promise and quietly drop the rest.
 
-- Oversaw the development of open data management and publishing platforms for various clients.
-- Ensured alignment of product development strategies with user needs and organizational goals.
-- Supported the adoption of open data standards and best practices.
+## Still building
 
-### Kathmandu Living Labs
-**Mobile App Developer and Tech Lead**  
-*2013 – 2018*
+Since August 2024 I have worked as a freelance Android developer in Kotlin and Jetpack Compose. One engagement in that period was Android SDK work for Splitkey at Cybernetica, the secure signing and authentication technology behind Smart-ID. Building SDKs that other teams embed is its own discipline: the interface is the product, and every breaking change is a promise broken in public.
 
-- Directed a team in creating mobile and web-based civic tech solutions for disaster risk reduction, governance, agriculture and community engagement.
-- Developed a mobile data collection system used by over 2500 engineers for the National Housing Reconstruction Program.
-- Developed a mobile app to display information and habitat of different species found in Nepal.
-- Engaged with INGOs, national and local governments, and farmer cooperatives to utilize open map data in their programs.
+## What I work on now
 
-## Education
+My current focus is open data provenance, GeoAI and digital twins. The question underneath all three is the one from the field, at a larger scale: can the data behind a decision show where it came from, how it changed, and who stands behind it? I write about that here, and I am preparing a first essay on what an audit of Tallinn's open datasets shows about provenance in practice.
 
-**Erasmus Mundus Master’s in Public Sector Innovation and E-Governance**  
-*Joint program by KU Leuven, University of Munster and Tallinn University of Technology*  
-*2018 – 2020*
+## Selected work
 
-**Bachelor in Computer Information System**  
-*Apex College, Pokhara University*
-*2008-2012*
+- **QuakeMap (2015):** report verification for the Nepal earthquake response, 2,035 reports tracked from first report to action taken.
+- **Data collection for 1 million households (2015 to 2018):** the Kathmandu Living Labs app and pipeline used by more than 2,500 engineers in the National Housing Reconstruction Program.
+- **OpenStreetMap in Bhutan (2016):** helping start the OSM community with the World Bank, Thimphu Thromde and Royal Thimphu College, designed for handover: local trainers, documented import process, interns hired by the city to carry it forward.
+- **CKAN platforms at Datopian (2020 to 2021):** delivery-side product ownership for open data platforms.
+- **Small pond mapping in Karnataka (2023):** a two-stage pipeline at HOT, MapSwipe detection followed by Tasking Manager digitization and validation, mapping ponds for an aquaculture startup reaching small farmers.
 
-## Projects
+## Background
 
-### [National Housing Reconstruction Program](https://www.youtube.com/watch?v=PJef2qB4wyc)
-*Mobile Developer*
-- Developed mobile application for the National Housing Reconstruction Program.
-- Trained over 2500 civil engineers to collect housing data using android tablets.
-- Set up ETL pipeline to provide data to the government for analysis.
+**Education.** Erasmus Mundus Master's in Public Sector Innovation and E-Governance (KU Leuven, University of Münster, Tallinn University of Technology, 2018 to 2020). My thesis, ["Living Labs in Commons-Based Peer Production for Crisis Response"](https://digikogu.taltech.ee/en/Download/948b9b05-d74c-4820-b9ae-e6e437a31c3c), studied how Kathmandu Living Labs acted as an information clearinghouse during the earthquake response. Bachelor in Computer Information Systems, Apex College (2008 to 2012).
 
-### [Eangaging Farmars in Mapping Agriculture and Food Security](https://www.youtube.com/watch?v=2xf0d-v4TPc)
-*Project Lead*
-- Trained high school students and farmers to map their place in OpenStreetMap
-- Developed a webplatform to display the collected data from OpenStreetMap.
+**Skills.** Product discovery and strategy, Agile delivery, user research with field teams and government clients. Android in Kotlin and Java, Jetpack Compose, Android SDK. PostGIS, QGIS, OpenStreetMap, CKAN, ETL pipelines, Docker, Kubernetes, GitHub Actions.
 
-## Publications
+**Languages.** Nepali (native), English (fluent), Hindi (conversational), Estonian (learning, A1 to A2).
 
-- **"OpenStreetMap revolutionizing farming in Nepal"**, [*GeoSpatial World Magazine*](https://www.geospatialworld.net/article/osm-revolutionizing-farming-nepal/), 2016.
-- **"Open source and open data's role in Nepal earthquake relief"**, [*opensource.com*](https://opensource.com/life/16/6/open-source-open-data-nepal-earthquake), 2016.
-
-## Languages
-
-- **Nepali:** Native 
-- **English:** Fluent
-- **Hindi:** Conversational
-
-## Interests
-
-- Open-source software
-- Civic technology
-- Humanitarian innovation
-- Data visualization
+**Publications.** Master's thesis (TalTech, 2020); "OpenStreetMap revolutionizing farming in Nepal", GeoSpatial World (2016); "Open source and open data's role in Nepal earthquake relief", opensource.com (2016).
 
 
