@@ -2,7 +2,7 @@
 layout: page
 title: "Data collection for 1 million households"
 order: 2
-employer: "Kathmandu Living Labs, 2013 to 2018"
+employer: "Kathmandu Living Labs"
 summary: "The Android data collection app and pipeline behind Nepal's National Housing Reconstruction Program survey."
 featured: true
 featured_summary: "Nepal's National Housing Reconstruction Program needed a damage survey of a million households, collected by engineers in the field and usable by government. I led the team that built the Android data collection app and the pipeline behind it."

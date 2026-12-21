@@ -2,7 +2,7 @@
 layout: page
 title: "QuakeMap: a feedback loop for earthquake reports"
 order: 1
-employer: "Kathmandu Living Labs, 2015"
+employer: "Kathmandu Living Labs"
 summary: "A verification system that carried 2,035 earthquake reports from first report to action taken, and tracked each one to closure."
 featured: true
 featured_summary: "During the 2015 Nepal earthquake, reports from people in need were scattered across social media and spreadsheets. QuakeMap gathered them in one place, verified them, routed them to responders and tracked each one to an outcome: 2,035 reports received, 978 verified, 434 acted on, 309 closed."

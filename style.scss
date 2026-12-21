@@ -375,7 +375,8 @@ footer { color: $dm-muted; }
   letter-spacing: .1em;
   text-transform: uppercase;
 }
-.landing > p:first-of-type { font-size: 19px; color: #b9cee2; }
+.landing > p.kicker { font-size: 13px; color: $dm-accent; }
+.landing > p:nth-of-type(2) { font-size: 19px; color: #b9cee2; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 6px; }
 .chip {
   border: 1px solid #24507a;
@@ -417,7 +418,15 @@ footer { color: $dm-muted; }
 // Story pages
 .post > .entry h2 { border-top: 1px solid $dm-line; padding-top: .8em; }
 
+p { text-align: left; }
+.post blockquote { color: $dm-muted; border-left: 3px solid $dm-accent; font-size: 19px; }
+html { background: $dm-bg; }
+
 // Settled on moving the import of syntax highlighting to the bottom of the CSS
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 @import "highlights";
 @import "svg-icons";
+
+// Dark Map code blocks (after the highlights import)
+.highlight { background-color: #101e30; border: 1px solid #1d3550; box-shadow: none; }
+.highlight .nx, .highlight .n, .highlight .p, .highlight .err { color: #dbe7f3; }

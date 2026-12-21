@@ -2,13 +2,13 @@
 layout: page
 title: "CKAN platforms at Datopian"
 order: 3
-employer: "Datopian, 2020 to 2021"
+employer: "Datopian"
 summary: "Product delivery for open data platforms, and the ETL pipelines that fed them."
 featured: true
 featured_summary: "Open data portals fail quietly when publishing is hard and metadata is an afterthought. As Product Owner at Datopian I delivered CKAN platforms for government and enterprise clients, and built the ETL pipelines that fed them."
 ---
 
-*Datopian, February 2020 to December 2021.*
+*Datopian*
 
 ## The problem
 
