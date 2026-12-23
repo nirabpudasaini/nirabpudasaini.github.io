@@ -45,6 +45,7 @@ My current focus is open data provenance, GeoAI and digital twins. The question 
 - **[Running hackathons in Nepal and Bangladesh (2022 to 2023)]({{ site.baseurl }}/work/osm-hackathons/):** designed and led Nepal's first national OSM competition, co-led Bangladesh's first disaster hackathon from the HOT side.
 - **[Small pond mapping in Karnataka (2023)]({{ site.baseurl }}/work/karnataka-aquaculture-mapping/):** a two-stage pipeline at HOT, MapSwipe detection followed by Tasking Manager digitization and validation, mapping ponds for an aquaculture startup reaching small farmers.
 - **[Packaging the Splitkey Android SDK]({{ site.baseurl }}/work/splitkey-sdk/):** Android SDK work for secure signing and authentication, the technology behind Smart-ID.
+- **[Mapping Pokhara for disaster resilience (2016 to 2018)]({{ site.baseurl }}/work/secondary-cities-pokhara/):** tech lead and mobile developer for Secondary Cities Pokhara, training student mappers with the university and building the Prepare Pokhara app, the digital version of the printed Pokhara Map Book.
 
 ## Background
 
